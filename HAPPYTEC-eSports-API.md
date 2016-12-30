@@ -2,7 +2,7 @@
 ...
 
 ### Return values / error codes
-...
+Every HTTP status code not equal 200 is an error! The delivered content is the error code as string. 1-32 chars, only A-Z, 0-9 and underlines. It's included in the header too.
 
 ### cURL CLI Example
 
