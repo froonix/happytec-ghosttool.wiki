@@ -7,7 +7,7 @@ Any HTTP status code unequal 200 is an error! The delivered content is the error
 ### cURL CLI Example
 
 ```bash
-curl -i -H "X-Auth-Token: <TOKEN>" --data "<DATA>" \
+curl -s -i -H "X-Auth-Token: <TOKEN>" --data "<DATA>" \
 "https://www.esports.happytec.at/api/<VERSION>/<MODULE>/<METHOD>.<ACTION>"
 ```
 * **TOKEN**: Only for `offline` module!
@@ -20,5 +20,5 @@ curl -i -H "X-Auth-Token: <TOKEN>" --data "<DATA>" \
 * **METHOD**/**ACTION**: e.g. `ghost.get`
 
 ```bash
-curl -i -H "X-Auth-Token: ..." --data "byID=1003" "https://www.esports.happytec.at/api/1.0/offline/ghost.get"
+curl -s -i -H "X-Auth-Token: ..." --data "byID=1003" "https://www.esports.happytec.at/api/1.0/offline/ghost.get"
 ```
