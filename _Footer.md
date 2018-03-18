@@ -1,0 +1,1 @@
+[happytec-ghosttool](https://github.com/froonix/happytec-ghosttool/wiki) wiki
